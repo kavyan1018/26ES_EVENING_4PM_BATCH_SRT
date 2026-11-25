@@ -1,0 +1,89 @@
+dev 
+
+    -> 1. Backend Development
+                -> mobile app : java , python , cotlin...
+
+    -> 2. Frontend Development
+                -> web app : HTML, CSS, JavaScript, React, Angular...
+
+    -> 3. Full Stack Development
+                -> web app : combination of frontend and backend technologies
+
+---------------------------/------------------------------
+
+Frontend Development -> HTML 
+
+HTML -> Hypertext Markup Language
+
+using the html we can create the structure of web pages
+
+website  : multiple of webpages
+
+webpage : single page of website
+
+-------------------------------------/-------------------------
+
+HTML -> 1991
+
+ver -> HTML5 -> 2014
+
+-------------------------------------------
+
+statics webpages -> Fixed content, no interaction with users    -> html 
+dynamic webpages -> Personalized content, interaction with users -> html + backend programming language (php, python, java...)
+
+
+----------------------------------------------
+
+html -> 
+
+    file -> file_name.html
+    file -> file_name.htm  
+
+        .htm                                            .html
+     -> Older ver                                    -> Newer ver
+     -> windows version                              -> Windows version
+
+     -> HTML supports both .htm and .html file extensions, 
+
+     -> .htm -> older versions of Windows 
+
+     -> ram -> 16mb approx  -> 1980s 
+
+     -> ram -> 2026 -> 6tb 
+
+     -> filename.html
+
+     after dot -> u can write 255 char 
+
+
+----------------------------------------------------------------------------------
+
+syntax 
+
+tags -> 
+
+    3 types of tags
+
+        1. Opening tag -> <tag_name>
+        2. Closing tag -> </tag_name>
+        3. Self closing tag -> <tag_name>
+
+-------------------------------------------
+structue of html 
+
+
+
+<!DOCTYPE html>  -> Document Type Declaration
+<html lang="en"> -> tells the browser that this is an HTML document and specifies the language as English
+<head>
+    <meta charset="UTF-8">  -> specifies the character encoding for the document as UTF-8
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>  -> specifies the title of the document, which is displayed in the browser's title bar or tab
+</head>
+<body>
+
+    // tages 
+    
+</body>
+</html>
